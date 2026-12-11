@@ -1,0 +1,62 @@
+{
+    "logo": {
+        "type": "file",
+        "source": "~/.config/fastfetch/logo.txt",
+        "color": {
+            "1": "red"
+        },
+        "padding": {
+            "top": 1,
+            "left": 2,
+            "right": 4
+        }
+    },
+    "display": {
+        "separator": " / ",
+        "color": {
+            "keys": "red",
+            "title": "red"
+        }
+    },
+    "modules": [
+        {
+            "type": "custom",
+            "format": "KONSTRUKT / 01"
+        },
+        "separator",
+        {
+            "type": "os",
+            "key": "SYSTEM"
+        },
+        {
+            "type": "kernel",
+            "key": "KERNEL"
+        },
+        {
+            "type": "wm",
+            "key": "COMPOSITOR"
+        },
+        {
+            "type": "display",
+            "key": "DISPLAY"
+        },
+        {
+            "type": "shell",
+            "key": "SHELL"
+        },
+        {
+            "type": "terminal",
+            "key": "TERMINAL"
+        },
+        {
+            "type": "memory",
+            "key": "MEMORY"
+        },
+        {
+            "type": "uptime",
+            "key": "UPTIME"
+        },
+        "separator",
+        "colors"
+    ]
+}
