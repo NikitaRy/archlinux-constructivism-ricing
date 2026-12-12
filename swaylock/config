@@ -1,0 +1,27 @@
+scaling=fill
+color=171717
+
+font=JetBrainsMono Nerd Font
+font-size=18
+
+indicator-idle-visible
+indicator-radius=65
+indicator-thickness=5
+
+inside-color=171717
+ring-color=b52b25
+line-color=171717
+text-color=d9d2bc
+
+key-hl-color=eee7d6
+bs-hl-color=b52b25
+
+inside-ver-color=171717
+ring-ver-color=d9d2bc
+text-ver-color=d9d2bc
+
+inside-wrong-color=b52b25
+ring-wrong-color=171717
+text-wrong-color=eee7d6
+
+separator-color=171717
