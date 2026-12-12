@@ -1,0 +1,26 @@
+:root {
+    --zen-primary-color: #b52b25 !important;
+    --toolbar-bgcolor: #171717 !important;
+    --toolbar-color: #d9d2bc !important;
+    --arrowpanel-background: #171717 !important;
+    --arrowpanel-color: #d9d2bc !important;
+    --tab-selected-bgcolor: #b52b25 !important;
+}
+
+#navigator-toolbox {
+    background: #171717 !important;
+}
+
+#urlbar-background {
+    background: #242424 !important;
+    border-radius: 0 !important;
+    border: 1px solid #757267 !important;
+}
+
+.tab-background {
+    border-radius: 0 !important;
+}
+
+toolbarbutton {
+    border-radius: 0 !important;
+}
