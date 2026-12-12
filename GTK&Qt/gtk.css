@@ -1,0 +1,51 @@
+@define-color theme_bg_color #171717;
+@define-color theme_fg_color #d9d2bc;
+@define-color theme_base_color #202020;
+@define-color theme_text_color #d9d2bc;
+@define-color theme_selected_bg_color #b52b25;
+@define-color theme_selected_fg_color #eee7d6;
+
+window {
+    background-color: #171717;
+    color: #d9d2bc;
+}
+
+headerbar {
+    background: #171717;
+    color: #d9d2bc;
+    border-bottom: 2px solid #b52b25;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+button {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+entry {
+    border-radius: 0;
+}
+
+entry:focus {
+    border-color: #b52b25;
+}
+
+selection {
+    background-color: #b52b25;
+    color: #eee7d6;
+}
+
+row:selected {
+    background-color: #b52b25;
+    color: #eee7d6;
+}
+
+scrollbar slider {
+    background-color: #757267;
+    border-radius: 0;
+}
+
+scrollbar slider:hover {
+    background-color: #b52b25;
+}
