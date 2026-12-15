@@ -1,0 +1,26 @@
+set font "JetBrainsMono Nerd Font 11"
+
+set default-bg "#171717"
+set default-fg "#d9d2bc"
+
+set statusbar-bg "#b52b25"
+set statusbar-fg "#eee7d6"
+
+set inputbar-bg "#171717"
+set inputbar-fg "#d9d2bc"
+
+set completion-bg "#242424"
+set completion-fg "#d9d2bc"
+set completion-highlight-bg "#b52b25"
+set completion-highlight-fg "#eee7d6"
+
+set recolor-lightcolor "#171717"
+set recolor-darkcolor "#d9d2bc"
+
+set recolor false
+set recolor-keephue true
+
+set adjust-open "width"
+set pages-per-row 1
+set page-padding 8
+set selection-clipboard clipboard
